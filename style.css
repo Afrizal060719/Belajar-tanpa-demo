@@ -1,0 +1,97 @@
+/* Styling Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f2f5;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background: #4CAF50;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 1.2rem;
+}
+
+/* Konten Utama */
+.content-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+}
+
+.text-content {
+    flex-basis: 55%;
+}
+
+.text-content h2 {
+    color: #388E3C;
+    margin-top: 0;
+    border-bottom: 2px solid #8BC34A;
+    padding-bottom: 10px;
+}
+
+.image-content {
+    flex-basis: 40%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.caption {
+    background: #fff;
+    padding: 10px;
+    margin: 0;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+/* Media Queries untuk Responsif */
+@media (max-width: 768px) {
+    .content-section {
+        flex-direction: column;
+    }
+
+    .text-content, .image-content {
+        flex-basis: 100%;
+        margin-bottom: 20px;
+    }
+}
